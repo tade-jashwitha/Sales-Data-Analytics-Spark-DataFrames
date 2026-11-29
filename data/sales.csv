@@ -1,0 +1,43 @@
+transaction_id,product_name,category,store_location,quantity_sold,unit_price,transaction_date
+T001,Laptop,Electronics,Delhi,1,45000,2026-10-01
+T002,Smartphone,Electronics,Mumbai,2,18000,2026-10-02
+T003,Headphones,Electronics,Bengaluru,8,1800,2026-10-03
+T004,Keyboard,Electronics,Chennai,5,1200,2026-10-04
+T005,Office Chair,Furniture,Delhi,3,5500,2026-10-05
+T006,Desk,Furniture,Mumbai,2,8500,2026-10-06
+T007,T-Shirt,Clothing,Bengaluru,14,600,2026-10-07
+T008,Jeans,Clothing,Chennai,9,1500,2026-10-08
+T009,Shoes,Clothing,Delhi,6,2200,2026-10-09
+T010,Rice Pack,Groceries,Mumbai,20,450,2026-10-10
+T011,Cooking Oil,Groceries,Bengaluru,25,180,2026-10-11
+T012,Coffee,Groceries,Chennai,12,350,2026-10-12
+T013,Laptop,Electronics,Mumbai,2,45000,2026-10-13
+T014,Smartphone,Electronics,Bengaluru,3,18000,2026-10-14
+T015,Headphones,Electronics,Chennai,9,1800,2026-10-15
+T016,Keyboard,Electronics,Delhi,6,1200,2026-10-16
+T017,Office Chair,Furniture,Mumbai,4,5500,2026-10-17
+T018,Desk,Furniture,Bengaluru,3,8500,2026-10-18
+T019,T-Shirt,Clothing,Chennai,15,600,2026-10-19
+T020,Jeans,Clothing,Delhi,10,1500,2026-10-20
+T021,Shoes,Clothing,Mumbai,7,2200,2026-10-21
+T022,Rice Pack,Groceries,Bengaluru,21,450,2026-10-22
+T023,Cooking Oil,Groceries,Chennai,26,180,2026-10-23
+T024,Coffee,Groceries,Delhi,13,350,2026-10-24
+T025,Laptop,Electronics,Bengaluru,3,45000,2026-10-25
+T026,Smartphone,Electronics,Chennai,4,18000,2026-10-26
+T027,Headphones,Electronics,Delhi,10,1800,2026-10-27
+T028,Keyboard,Electronics,Mumbai,7,1200,2026-10-28
+T029,Office Chair,Furniture,Bengaluru,5,5500,2026-10-01
+T030,Desk,Furniture,Chennai,4,8500,2026-10-02
+T031,T-Shirt,Clothing,Delhi,16,600,2026-10-03
+T032,Jeans,Clothing,Mumbai,11,1500,2026-10-04
+T033,Shoes,Clothing,Bengaluru,8,2200,2026-10-05
+T034,Rice Pack,Groceries,Chennai,22,450,2026-10-06
+T035,Cooking Oil,Groceries,Delhi,27,180,2026-10-07
+T036,Coffee,Groceries,Mumbai,14,350,2026-10-08
+T037,Laptop,Electronics,Delhi,,45000,2026-10-10
+T038,Desk,Furniture,Mumbai,-2,8500,2026-10-11
+T039,Coffee,Groceries,Chennai,5,abc,2026-10-12
+T040,Shoes,Clothing,Delhi,3,2200,not-a-date
+T041,T-Shirt,Clothing,,5,600,2026-10-14
+T042,Rice Pack,Groceries,Mumbai,2,-450,2026-10-15
